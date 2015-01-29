@@ -1,1 +1,1 @@
-Welcome to the event wiki!
+:sushi: の記録
